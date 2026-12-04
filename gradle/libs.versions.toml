@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # Kept separate from `kotlin` (the compiler/toolchain version, needed for
 # Arrow 2.3's native klib ABI): this is the kotlin-stdlib version actually
 # declared in our published POM/module metadata, matching compilerOptions'
