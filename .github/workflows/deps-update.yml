@@ -82,7 +82,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install nushell
-        uses: None
+        uses: ./.github/actions/setup-nu
         with:
           version: "0.116.1"
       - name: Open or update the failure issue
