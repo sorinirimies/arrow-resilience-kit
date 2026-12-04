@@ -101,6 +101,7 @@ kotlin {
 
     compilerOptions {
         optIn.add("kotlin.time.ExperimentalTime")
+        optIn.add("kotlinx.coroutines.ExperimentalCoroutinesApi")
         // Lets consumers on an older embedded Kotlin compiler (e.g. Gradle's kotlin-dsl /
         // precompiled-script-plugin machinery, which is pinned to whatever Kotlin version
         // ships with that Gradle release) still read this library's metadata. Bump this only
