@@ -2,6 +2,50 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.11.7](https://github.com/sorinirimies/arrow-resilience-kit/releases/tag/0.11.7) - 2026-12-04
+
+### 🐛 Bug Fixes
+
+- **ci:** use the local setup-nu action in the nightly failure notice ([e39c4c5](https://github.com/sorinirimies/arrow-resilience-kit/commit/e39c4c505e1aeb869a9ac160c6770eba62a68979))
+- **build:** opt in to ExperimentalCoroutinesApi for tests ([d2d2099](https://github.com/sorinirimies/arrow-resilience-kit/commit/d2d209932d5fc3c97d1fb202349778340aa10fe4))
+
+### 📦 Build
+
+- bump the gradle group with 2 updates (#12) ([be201d3](https://github.com/sorinirimies/arrow-resilience-kit/commit/be201d383562b70607b91c819aeab2087f636037))
+
+### 🔄 CI
+
+- open an issue when the nightly fails; fix header comment ([ec55016](https://github.com/sorinirimies/arrow-resilience-kit/commit/ec550163dfdc953eaaf1dec863bc54ba65d20a51))
+- move the nightly failure notice into scripts/ci/notify_failure.nu ([372a9eb](https://github.com/sorinirimies/arrow-resilience-kit/commit/372a9eb473e2153ee941db1f5045322fe748711a))
+
+**Full Changelog**: https://github.com/sorinirimies/arrow-resilience-kit/compare/0.11.5...0.11.7
+
+## [0.11.5](https://github.com/sorinirimies/arrow-resilience-kit/releases/tag/0.11.5) - 2026-11-24
+
+### 📦 Build
+
+- bump the gradle group with 3 updates (#11) ([d3c9296](https://github.com/sorinirimies/arrow-resilience-kit/commit/d3c92962a558ceed88bd4d980f9e871fe50b75a4))
+
+**Full Changelog**: https://github.com/sorinirimies/arrow-resilience-kit/compare/0.11.4...0.11.5
+
+## [0.11.4](https://github.com/sorinirimies/arrow-resilience-kit/releases/tag/0.11.4) - 2026-11-15
+
+_Maintenance release: version bump and generated files only._
+
+**Full Changelog**: https://github.com/sorinirimies/arrow-resilience-kit/compare/0.11.3...0.11.4
+
+## [0.11.3](https://github.com/sorinirimies/arrow-resilience-kit/releases/tag/0.11.3) - 2026-11-12
+
+_Maintenance release: version bump and generated files only._
+
+**Full Changelog**: https://github.com/sorinirimies/arrow-resilience-kit/compare/0.11.2...0.11.3
+
+## [0.11.2](https://github.com/sorinirimies/arrow-resilience-kit/releases/tag/0.11.2) - 2026-11-11
+
+_Maintenance release: version bump and generated files only._
+
+**Full Changelog**: https://github.com/sorinirimies/arrow-resilience-kit/compare/0.11.1...0.11.2
+
 ## [0.11.1](https://github.com/sorinirimies/arrow-resilience-kit/releases/tag/0.11.1) - 2026-11-09
 
 ### 🐛 Bug Fixes
