@@ -17,7 +17,7 @@ arrow = "2.3.0.1"
 kotest = "6.2.7"
 kotlin-logging = "8.0.7"
 logback = "1.6.8"
-dokka = "2.3.0"
+dokka = "2.3.1"
 detekt = "1.23.8"
 kover = "0.9.11"
 
