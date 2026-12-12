@@ -127,7 +127,7 @@ kotlin {
         generateTypeScriptDefinitions()
         compilations["main"].packageJson {
             customField("description", "Kotlin Multiplatform resilience patterns built on Arrow-kt -- JS/TypeScript facade")
-            customField("license", "MIT")
+            customField("license", "MIT OR Apache-2.0")
             customField("homepage", "https://github.com/sorinirimies/arrow-resilience-kit")
             customField(
                 "repository",

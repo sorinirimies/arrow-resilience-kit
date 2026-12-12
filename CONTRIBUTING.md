@@ -45,4 +45,4 @@ just api-dump       # update api/ after an intended API change (commit it)
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the MIT License.
+By contributing, you agree that your contributions will be dual licensed under the MIT License and the Apache License 2.0, without any additional terms or conditions.
