@@ -19,8 +19,8 @@ let package = Package(
         // scripts/update_package_swift.nu — do not edit them by hand.
         .binaryTarget(
             name: "ArrowResilienceKit",
-            url: "https://github.com/sorinirimies/arrow-resilience-kit/releases/download/0.11.9/ArrowResilienceKit.xcframework.zip",
-            checksum: "0ab4cc12958e0c8a9792563eb5a597e06c137866cbcde9b94a305867eebe2e27"
+            url: "https://github.com/sorinirimies/arrow-resilience-kit/releases/download/0.11.10/ArrowResilienceKit.xcframework.zip",
+            checksum: "a4fc65efe5e4fb58785c235ebb41763e63b85cbf2e1941d37b8a7ddd966483e9"
         ),
     ]
 )
