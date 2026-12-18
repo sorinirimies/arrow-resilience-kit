@@ -20,7 +20,7 @@ let package = Package(
         .binaryTarget(
             name: "ArrowResilienceKit",
             url: "https://github.com/sorinirimies/arrow-resilience-kit/releases/download/0.11.11/ArrowResilienceKit.xcframework.zip",
-            checksum: "cf3acad2ae2d16ac676b2eaf12955d6ad5c1c8a0fdb7fac81d7ed5b239daa2ac"
+            checksum: "07c20f0f3d34b430f7cf40c38225e768862ca55c2bbe2264d9ca333a0ae72392"
         ),
     ]
 )
